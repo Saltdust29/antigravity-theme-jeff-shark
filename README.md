@@ -74,14 +74,8 @@ jeff-the-land-shark/
     └── chat-column-light.svg
 ```
 
-## License & Fan Art Disclaimer / 许可与版权声明
+## License / 许可证
 
-- **Theme configuration & non-character SVGs** (`plugin.json`, `themes/*.json`, `assets/chat-dark.svg`, `assets/chat-light.svg`, `README.md`) are licensed under the **MIT License** (see [LICENSE](LICENSE)).
-- **Character artwork excluded:** `assets/home-dark.jpg`, `assets/home-light.jpg`, `assets/logo.png`, and the embedded raster sprite inside `assets/chat-column-dark.svg` / `assets/chat-column-light.svg` are **NOT** covered by the MIT License.
-- **Unofficial fan project:** *Jeff the Land Shark* is the trademark and copyrighted character of **Marvel Characters, Inc. / The Walt Disney Company**. This repository is an unofficial, non-commercial fan theme and is not affiliated with or endorsed by Marvel, Disney, or Google. If you are a rights holder and want any asset removed, please open an issue.
+This project is licensed under the [MIT License](LICENSE).
 
----
-
-- **主题配置与非角色装饰 SVG** 按 MIT 协议开源（见 [LICENSE](LICENSE)）。
-- **角色插画排除在 MIT 协议之外**：上述包含 Jeff 形象的图片及内嵌位图不属于 MIT 授权范围。
-- **非官方同人声明**：*Jeff the Land Shark* 角色版权及商标归漫威（Marvel / Disney）所有。本项目仅为非商用个人兴趣与同人分享，与 Marvel、Disney 或 Google 无关；如涉及权利争议请通过 Issue 联系移除。
+本项目采用 [MIT 许可证](LICENSE) 开源。
