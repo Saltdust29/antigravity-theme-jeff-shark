@@ -1,83 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
-  <defs>
-    <radialGradient id="topMist" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
-      <stop offset="0%" stop-color="#56B4E9" stop-opacity="0.14"/>
-      <stop offset="48%" stop-color="#38B2D8" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#0E1C2A" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="coralBloom" cx="88%" cy="88%" r="42%">
-      <stop offset="0%" stop-color="#FF85A2" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0E1C2A" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="jadeCorner" cx="10%" cy="78%" r="40%">
-      <stop offset="0%" stop-color="#4CE0B3" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#0E1C2A" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#56B4E9" stop-opacity="0.03"/>
-      <stop offset="50%" stop-color="#67D4F1" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#56B4E9" stop-opacity="0.03"/>
-    </linearGradient>
-    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4CE0B3" stop-opacity="0.02"/>
-      <stop offset="50%" stop-color="#56B4E9" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#FF85A2" stop-opacity="0.05"/>
-    </linearGradient>
-  </defs>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
   <style>
-    @keyframes speckDriftA {
-      0% { transform: translateY(35px) translateX(0px); opacity: 0; }
-      20% { opacity: 0.72; }
-      80% { opacity: 0.58; }
-      100% { transform: translateY(-165px) translateX(10px); opacity: 0; }
+    @keyframes pixelFloatA {
+      0%, 100% { transform: translateY(0px); opacity: 0.45; }
+      50% { transform: translateY(-6px); opacity: 0.9; }
     }
-    @keyframes speckDriftB {
-      0% { transform: translateY(25px) translateX(0px); opacity: 0; }
-      20% { opacity: 0.65; }
-      80% { opacity: 0.52; }
-      100% { transform: translateY(-145px) translateX(-12px); opacity: 0; }
+    @keyframes pixelFloatB {
+      0%, 100% { transform: translateY(0px); opacity: 0.35; }
+      50% { transform: translateY(-5px); opacity: 0.85; }
     }
-    @keyframes waveDrift {
+    @keyframes pixelWaveA {
       0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(-28px); }
+      50% { transform: translateX(-8px); }
     }
-    .s1 { animation: speckDriftA 22s ease-in-out infinite; }
-    .s2 { animation: speckDriftB 26s ease-in-out infinite -8s; }
-    .s3 { animation: speckDriftA 29s ease-in-out infinite -15s; }
-    .w1 { animation: waveDrift 20s ease-in-out infinite; }
-    .w2 { animation: waveDrift 26s ease-in-out infinite reverse; }
+    @keyframes pixelWaveB {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(8px); }
+    }
+    @keyframes pixelTwinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.85; }
+    }
+    .fa { animation: pixelFloatA 6s steps(6, end) infinite; }
+    .fb { animation: pixelFloatB 7.5s steps(6, end) infinite -2s; }
+    .wa { animation: pixelWaveA 8s steps(8, end) infinite; }
+    .wb { animation: pixelWaveB 10s steps(8, end) infinite; }
+    .tw1 { animation: pixelTwinkle 3.2s steps(2, end) infinite; }
+    .tw2 { animation: pixelTwinkle 4.4s steps(2, end) infinite -1.5s; }
+    .tw3 { animation: pixelTwinkle 3.8s steps(2, end) infinite -2.4s; }
     @media (prefers-reduced-motion: reduce) {
-      .s1, .s2, .s3, .w1, .w2 { animation: none !important; opacity: 0.55; }
+      .fa, .fb, .wa, .wb, .tw1, .tw2, .tw3 { animation: none !important; }
     }
   </style>
 
-  <!-- Soft sumi-e ink-wash ambient pools -->
-  <rect width="1600" height="1000" fill="url(#topMist)"/>
-  <rect width="1600" height="1000" fill="url(#coralBloom)"/>
-  <rect width="1600" height="1000" fill="url(#jadeCorner)"/>
+  <!-- Subtle deep ocean night gradient bands (stepped pixel feel) -->
+  <rect x="0" y="0" width="320" height="200" fill="#1B222C" fill-opacity="0"/>
+  <rect x="0" y="0" width="320" height="28" fill="#324150" fill-opacity="0.16"/>
+  <rect x="0" y="28" width="320" height="20" fill="#324150" fill-opacity="0.09"/>
+  <rect x="0" y="48" width="320" height="14" fill="#324150" fill-opacity="0.04"/>
 
-  <!-- Delicate ukiyo-e brush-inspired mist & wave bands along bottom -->
-  <path class="w1" d="M-80 926 Q180 882 440 924 T960 918 T1480 928 T1720 916 L1720 1020 L-80 1020 Z" fill="url(#waveGrad1)"/>
-  <path class="w2" d="M-80 956 Q240 920 540 956 T1120 946 T1680 958 L1680 1020 L-80 1020 Z" fill="url(#waveGrad2)"/>
+  <!-- Subtle pixel edge glow blocks -->
+  <rect x="0" y="168" width="320" height="10" fill="#465A69" fill-opacity="0.10"/>
+  <rect x="0" y="178" width="320" height="12" fill="#52697A" fill-opacity="0.14"/>
+  <rect x="0" y="190" width="320" height="10" fill="#5D7787" fill-opacity="0.18"/>
 
-  <!-- Floating watercolor paint splatters & starlight flecks near margins -->
-  <g class="s1">
-    <circle cx="110" cy="760" r="6" fill="#67D4F1" opacity="0.22"/>
-    <circle cx="132" cy="792" r="2.8" fill="#FFD166" opacity="0.34"/>
-    <circle cx="92" cy="712" r="2.2" fill="#E6F8FF" opacity="0.36"/>
-    <circle cx="144" cy="430" r="3.4" fill="#67D4F1" opacity="0.22"/>
+  <!-- Distant stepped pixel wave layer 1 -->
+  <g class="wa" fill="#8BA8B5" fill-opacity="0.10">
+    <path d="M-16 184 H12 V182 H28 V180 H48 V182 H64 V184 H92 V182 H112 V180 H132 V182 H148 V184 H176 V182 H196 V180 H216 V182 H232 V184 H260 V182 H280 V180 H300 V182 H320 V184 H336 V202 H-16 Z"/>
   </g>
-  <g class="s2">
-    <circle cx="1480" cy="740" r="7" fill="#67D4F1" opacity="0.2"/>
-    <circle cx="1450" cy="778" r="3.1" fill="#FF85A2" opacity="0.28"/>
-    <circle cx="1508" cy="692" r="2.4" fill="#FFD166" opacity="0.32"/>
-    <circle cx="1418" cy="390" r="4" fill="#4CE0B3" opacity="0.2"/>
+
+  <!-- Closer stepped pixel wave layer 2 with tiny mist foam pixels -->
+  <g class="wb">
+    <path d="M-16 190 H20 V188 H40 V186 H56 V188 H76 V190 H108 V188 H128 V186 H144 V188 H164 V190 H196 V188 H216 V186 H232 V188 H252 V190 H284 V188 H304 V186 H320 V188 H336 V202 H-16 Z" fill="#8FB5A3" fill-opacity="0.09"/>
+    <rect x="38" y="186" width="6" height="2" fill="#D7DCE0" fill-opacity="0.18"/>
+    <rect x="126" y="186" width="6" height="2" fill="#D7DCE0" fill-opacity="0.16"/>
+    <rect x="214" y="186" width="6" height="2" fill="#D7DCE0" fill-opacity="0.18"/>
+    <rect x="302" y="186" width="6" height="2" fill="#D7DCE0" fill-opacity="0.15"/>
   </g>
-  <g class="s3">
-    <circle cx="165" cy="240" r="2.6" fill="#FFD166" opacity="0.3"/>
-    <circle cx="212" cy="282" r="4.8" fill="#67D4F1" opacity="0.18"/>
-    <circle cx="1455" cy="220" r="2.4" fill="#E6F8FF" opacity="0.34"/>
-    <circle cx="1395" cy="268" r="5" fill="#FF85A2" opacity="0.16"/>
+
+  <!-- Twinkling muted Morandi pixel stars -->
+  <g class="tw1" fill="#CFC08E">
+    <rect x="22" y="24" width="2" height="2"/>
+    <rect x="20" y="26" width="6" height="2"/>
+    <rect x="22" y="28" width="2" height="2"/>
+    <rect x="292" y="34" width="2" height="2"/>
+    <rect x="290" y="36" width="6" height="2"/>
+    <rect x="292" y="38" width="2" height="2"/>
+  </g>
+  <g class="tw2" fill="#C4CFD6">
+    <rect x="38" y="54" width="2" height="2"/>
+    <rect x="14" y="76" width="2" height="2"/>
+    <rect x="304" y="66" width="2" height="2"/>
+    <rect x="278" y="20" width="2" height="2"/>
+  </g>
+  <g class="tw3" fill="#CF9A9A">
+    <rect x="28" y="102" width="2" height="2"/>
+    <rect x="298" y="108" width="2" height="2"/>
+    <rect x="286" y="150" width="2" height="2"/>
+  </g>
+
+  <!-- Floating square pixel bubbles along outer edges -->
+  <g class="fa">
+    <rect x="18" y="138" width="4" height="4" fill="#93B7C2" fill-opacity="0.18"/>
+    <rect x="19" y="139" width="1" height="1" fill="#D7DCE0" fill-opacity="0.40"/>
+    <rect x="30" y="154" width="3" height="3" fill="#CF9A9A" fill-opacity="0.18"/>
+    <rect x="12" y="118" width="2" height="2" fill="#8FB5A3" fill-opacity="0.24"/>
+  </g>
+  <g class="fb">
+    <rect x="294" y="134" width="4" height="4" fill="#93B7C2" fill-opacity="0.18"/>
+    <rect x="295" y="135" width="1" height="1" fill="#D7DCE0" fill-opacity="0.40"/>
+    <rect x="282" y="160" width="3" height="3" fill="#CFC08E" fill-opacity="0.20"/>
+    <rect x="306" y="92" width="2" height="2" fill="#93B7C2" fill-opacity="0.22"/>
   </g>
 </svg>
