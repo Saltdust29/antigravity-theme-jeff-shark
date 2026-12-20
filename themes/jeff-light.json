@@ -1,0 +1,62 @@
+{
+  "id": "jeff-light",
+  "label": "Jeff the Land Shark",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6FBFE",
+    "foreground": "#173147",
+    "primary": "#1976A5",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#C4325B",
+    "sidebar": "#EBF5FB",
+    "card": "#FFFFFF",
+    "homeGlow": "#56B4E938",
+    "border": "#1976A51F",
+    "cardBorder": "#1976A529",
+    "link": "#1472A4",
+    "success": "#0E805E",
+    "warning": "#A86200",
+    "error": "#CC3158",
+    "sidebarStrong": "#DFEEF8",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#1976A540",
+    "cardBorderStrong": "#1976A552"
+  },
+  "syntax": {
+    "comment": "#567892",
+    "punctuation": "#4B6C85",
+    "property": "#0D7A94",
+    "deleted": "#CC3158",
+    "inserted": "#0E805E",
+    "tag": "#C4325B",
+    "constant": "#B55A16",
+    "number": "#A66100",
+    "string": "#0E7A5F",
+    "attrName": "#186BAE",
+    "builtin": "#0C7994",
+    "operator": "#2B6691",
+    "variable": "#173147",
+    "attrValue": "#0E7A5F",
+    "keyword": "#C43260",
+    "function": "#1469A1",
+    "className": "#965800",
+    "regex": "#7243B5"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

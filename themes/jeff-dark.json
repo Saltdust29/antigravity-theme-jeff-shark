@@ -1,0 +1,62 @@
+{
+  "id": "jeff-dark",
+  "label": "Jeff the Land Shark",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1C2A",
+    "foreground": "#EAF4FA",
+    "primary": "#56B4E9",
+    "primaryForeground": "#091824",
+    "codeForeground": "#FF8BA7",
+    "sidebar": "#0A1521",
+    "card": "#142638",
+    "homeGlow": "#56B4E92E",
+    "border": "#56B4E924",
+    "cardBorder": "#7CC4EB33",
+    "link": "#67D4F1",
+    "success": "#4CE0B3",
+    "warning": "#FFD166",
+    "error": "#FF708D",
+    "sidebarStrong": "#08111B",
+    "cardStrong": "#192F45",
+    "borderStrong": "#7CC4EB4D",
+    "cardBorderStrong": "#8CD0F561"
+  },
+  "syntax": {
+    "comment": "#749CB9",
+    "punctuation": "#8CB3CE",
+    "property": "#7BD3EA",
+    "deleted": "#FF708D",
+    "inserted": "#4CE0B3",
+    "tag": "#FF8BA7",
+    "constant": "#FFB774",
+    "number": "#FFD166",
+    "string": "#7BE4C2",
+    "attrName": "#9CCBFF",
+    "builtin": "#56D1E8",
+    "operator": "#84C7F2",
+    "variable": "#EAF4FA",
+    "attrValue": "#7BE4C2",
+    "keyword": "#FF85A2",
+    "function": "#6CC4FF",
+    "className": "#FFE082",
+    "regex": "#C3A6FF"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.9
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    }
+  }
+}

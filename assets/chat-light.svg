@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sunWash" cx="50%" cy="0%" r="72%" fx="50%" fy="0%">
+      <stop offset="0%" stop-color="#56B4E9" stop-opacity="0.12"/>
+      <stop offset="48%" stop-color="#7CD8F5" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#F6FBFE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coralBloomL" cx="90%" cy="86%" r="42%">
+      <stop offset="0%" stop-color="#F46B8A" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#F6FBFE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="celadonCorner" cx="10%" cy="80%" r="38%">
+      <stop offset="0%" stop-color="#22B8CF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F6FBFE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lightWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56B4E9" stop-opacity="0.04"/>
+      <stop offset="50%" stop-color="#22B8CF" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#56B4E9" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="lightWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7CC4EB" stop-opacity="0.03"/>
+      <stop offset="50%" stop-color="#56B4E9" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#F46B8A" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes speckDriftA {
+      0% { transform: translateY(35px) translateX(0px); opacity: 0; }
+      20% { opacity: 0.72; }
+      80% { opacity: 0.58; }
+      100% { transform: translateY(-165px) translateX(10px); opacity: 0; }
+    }
+    @keyframes speckDriftB {
+      0% { transform: translateY(25px) translateX(0px); opacity: 0; }
+      20% { opacity: 0.65; }
+      80% { opacity: 0.52; }
+      100% { transform: translateY(-145px) translateX(-12px); opacity: 0; }
+    }
+    @keyframes waveDrift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+    }
+    .s1 { animation: speckDriftA 22s ease-in-out infinite; }
+    .s2 { animation: speckDriftB 26s ease-in-out infinite -8s; }
+    .s3 { animation: speckDriftA 29s ease-in-out infinite -15s; }
+    .w1 { animation: waveDrift 20s ease-in-out infinite; }
+    .w2 { animation: waveDrift 26s ease-in-out infinite reverse; }
+    @media (prefers-reduced-motion: reduce) {
+      .s1, .s2, .s3, .w1, .w2 { animation: none !important; opacity: 0.55; }
+    }
+  </style>
+
+  <!-- Soft washi-paper watercolor washes -->
+  <rect width="1600" height="1000" fill="url(#sunWash)"/>
+  <rect width="1600" height="1000" fill="url(#coralBloomL)"/>
+  <rect width="1600" height="1000" fill="url(#celadonCorner)"/>
+
+  <!-- Delicate ukiyo-e inspired wave bands along the bottom -->
+  <path class="w1" d="M-80 926 Q180 882 440 924 T960 918 T1480 928 T1720 916 L1720 1020 L-80 1020 Z" fill="url(#lightWave1)"/>
+  <path class="w2" d="M-80 956 Q240 920 540 956 T1120 946 T1680 958 L1680 1020 L-80 1020 Z" fill="url(#lightWave2)"/>
+
+  <!-- Floating indigo & coral watercolor paint splatters along margins -->
+  <g class="s1">
+    <circle cx="110" cy="760" r="6" fill="#1976A5" opacity="0.14"/>
+    <circle cx="132" cy="792" r="2.8" fill="#F46B8A" opacity="0.22"/>
+    <circle cx="92" cy="712" r="2.2" fill="#22B8CF" opacity="0.22"/>
+    <circle cx="144" cy="430" r="3.4" fill="#1976A5" opacity="0.14"/>
+  </g>
+  <g class="s2">
+    <circle cx="1480" cy="740" r="7" fill="#1976A5" opacity="0.13"/>
+    <circle cx="1450" cy="778" r="3.1" fill="#F46B8A" opacity="0.22"/>
+    <circle cx="1508" cy="692" r="2.4" fill="#0E805E" opacity="0.2"/>
+    <circle cx="1418" cy="390" r="4" fill="#22B8CF" opacity="0.16"/>
+  </g>
+  <g class="s3">
+    <circle cx="165" cy="240" r="2.6" fill="#1976A5" opacity="0.16"/>
+    <circle cx="212" cy="282" r="4.8" fill="#22B8CF" opacity="0.14"/>
+    <circle cx="1455" cy="220" r="2.4" fill="#F46B8A" opacity="0.18"/>
+    <circle cx="1395" cy="268" r="5" fill="#1976A5" opacity="0.12"/>
+  </g>
+</svg>
